@@ -1,4 +1,4 @@
-# Linux Terminal Simulator for Windows!
+# Linux Terminal Simulator for Windows
 
 ![Windows Batch](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows)
 ![MIT License](https://img.shields.io/badge/License-MIT-green.svg)
